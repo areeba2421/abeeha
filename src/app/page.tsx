@@ -1,102 +1,80 @@
-import Image from "next/image";
-
-export default function Home() {
+export default function KnowledgeHub() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="min-h-screen bg-gradient-to-b from-green-50 to-white text-gray-800">
+      {/* Header */}
+      <header className="bg-white shadow">
+        <div className="max-w-6xl mx-auto flex justify-between items-center p-4">
+          <h1 className="text-2xl font-bold text-green-600">KnowledgeHub</h1>
+          <nav className="space-x-4 text-sm font-medium">
+            <a href="#" className="hover:text-green-500">Home</a>
+            <a href="#" className="hover:text-green-500">Articles</a>
+            <a href="#" className="hover:text-green-500">Contact</a>
+          </nav>
+        </div>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Banner (Pic 1) */}
+      <section className="relative">
+        <img
+          src="pic.jpg"
+          alt="Knowledge Banner"
+          className="w-full h-64 object-cover"
+        />
+        <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-white drop-shadow">
+            Expand Your Mind, Learn Every Day
+          </h2>
+        </div>
+      </section>
+
+      {/* Main Content */}
+      <main className="max-w-5xl mx-auto p-8 space-y-8">
+        <section>
+          <h3 className="text-2xl font-bold mb-4 text-green-600">Featured Article</h3>
+          <p className="text-gray-700 leading-relaxed">
+            In today’s world, knowledge is the greatest power. At KnowledgeHub, we bring 
+            you insightful articles, study tips, and educational resources that help you 
+            stay ahead. Whether you’re a student, a professional, or just a curious learner, 
+            our goal is to provide content that fuels your growth and inspires creativity.
+          </p>
+        </section>
+
+        {/* Content with Pic 2 */}
+        <section className="grid md:grid-cols-2 gap-6 items-center">
+          <div>
+            <h3 className="text-2xl font-bold mb-4 text-green-600">Why Knowledge Matters</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Knowledge shapes how we see the world, make decisions, and solve problems. 
+              By learning new things every day, you improve not only your academic and 
+              professional life but also your personal growth.
+            </p>
+            <p className="text-gray-700 leading-relaxed">
+              Continuous learning keeps your mind sharp and makes you adaptable in a 
+              fast-changing society. Reading articles, practicing skills, and sharing 
+              ideas are the keys to building a better future.
+            </p>
+          </div>
+          <img
+            src="img.jpg"
+            alt="Knowledge Illustration"
+            className="w-full h-64 object-cover rounded-lg shadow"
+          />
+        </section>
+
+        <div className="bg-green-100 rounded-lg p-6 shadow-lg">
+          <h4 className="text-lg font-semibold mb-2 text-green-700">Daily Motivation</h4>
+          <p className="text-gray-700 leading-relaxed">
+            “The beautiful thing about learning is that nobody can take it away from you.”  
+            <br /> – B.B. King
+          </p>
         </div>
       </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+
+      {/* Footer */}
+      <footer className="bg-white border-t border-gray-200 mt-12">
+        <div className="max-w-6xl mx-auto p-4 text-center text-sm text-gray-500">
+          © 2025 KnowledgeHub. Learn. Grow. Inspire.
+        </div>
       </footer>
     </div>
   );
